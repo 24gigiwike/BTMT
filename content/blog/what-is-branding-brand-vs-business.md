@@ -22,7 +22,7 @@ keywords:
   - why is branding important
   - pillars of branding
   - brand strategy vs. brand identity
-status: Published
+status: Draft
 featured: true
 image: /assets/images/blog/etienne-girardet-rxwthmcctx0-unsplash.jpg
 seo:
