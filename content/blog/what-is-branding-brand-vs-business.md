@@ -83,11 +83,11 @@ Here are seven measurable ways investing in branding impacts your bottom line:
 
 **A business is the functional, operational entity that produces and sells goods or services for profit, while a brand is the emotional, psychological, and reputational perception customers associate with that entity.** Entrepreneurs often use the terms interchangeably, yet separating them prevents critical strategic blind spots.
 
-| **Dimension** | **Business** | **Brand** |
-
-| --- | --- | --- |
-
-| Core focus | Predomantly sales and generating revenue | Target market |
+| column1 | column2 | column3 | column4 |  |  |
+| ------- | ------- | ------- | ------- | --- | --- |
+| row1 | row2 | row3 | row4 |  |  |
+| row1 | row2 | row3 | row4 |  |  |
+| row1 | row2 | row3 | row4 |  |  |
 
 ### Practical Example: Mercedes-Benz
 
